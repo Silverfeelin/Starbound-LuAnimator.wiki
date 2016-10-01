@@ -8,3 +8,4 @@
 ### Other Useful Pages
 * [[Cropping Assets]]
 * [[Using a different Tech]]
+* [[Making your character invisible]]
