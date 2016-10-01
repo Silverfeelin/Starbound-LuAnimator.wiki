@@ -41,4 +41,6 @@ https://drive.google.com/file/d/0B_0CRbs5O9b-cDU4TXFyVTExRFE/view?usp=sharing
 * Drag the modified `.json` file on top of the `make_versioned_json.bat` file. This will overwrite the existing player file.
  * Make sure you haven't touched the file name.
 
+&nbsp;
+
 ![](https://raw.githubusercontent.com/Silverfeelin/LuAnimator/master/readme/invisibleCharacter.png)
