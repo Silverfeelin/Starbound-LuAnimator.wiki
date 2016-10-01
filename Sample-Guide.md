@@ -66,3 +66,5 @@ Generate the spawn command and paste it in-game.
 With everything set up, you should be able to activate animations by pressing your key bound to animating.
 
 If the animation does not appear in the right position, offset the canvas position in the Drawables Generator, create a new item and spawn that item. You do not need to do anything else.
+
+![](https://raw.githubusercontent.com/Silverfeelin/LuAnimator/master/readme/guide/result.png)
