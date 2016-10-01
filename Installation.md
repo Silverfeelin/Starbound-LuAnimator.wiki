@@ -17,7 +17,7 @@ If you have already set everything up, skip straight to [[Usage]].
  * If you're asked to overwrite files, cancel and go back to the previous step.
 
 ### In-Game Setup
-*Commands require `/admin` mode to be active. For this reason, it is recommended to follow these steps in singleplayer.
+*Commands require `/admin` mode to be active. For this reason, it is recommended to follow these steps in singleplayer.*
 
 1. Select your character.
 1. Unlock the `dash` tech if you don't have it already.
