@@ -1,4 +1,3 @@
-# Installation
 This guide will help you install the LuAnimator application and tech so that both are ready for use.  
 If you have already set everything up, skip straight to [[Usage]].
 
