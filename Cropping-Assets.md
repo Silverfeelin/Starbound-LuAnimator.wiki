@@ -1,7 +1,5 @@
 The frames for a lot of animated game assets are found in single image files. You can split these assets into frames easily in the application.
 
-When you're done cropping your image(s), go back to [[Usage]]!
-
 ## Usage
 * Open the LuAnimator application.
 * Define the pixel width and height for each *frame*.
