@@ -11,8 +11,6 @@ The frames for a lot of animated game assets are found in single image files. Yo
 ![](https://raw.githubusercontent.com/Silverfeelin/LuAnimator/master/readme/enterFrameDimensions.png)  
 *Filling in the dimensions for each frame.*
 
-&nbsp;
-
 * Select the image to crop. The file itself will not be modified.
 * Select a location and base file name for the cropped frames.
  * A 3-digit number will be added to the end of the selected file name. The name `frame` will create files such as `frame001.png`.
