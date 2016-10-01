@@ -3,6 +3,8 @@
 Once your animations are set up properly, you'll most likely want to make your character invisible. This guide covers just that.  
 Note that these changes will make your character invisible permanently. It is highly recommended to make a new character
 
+![](https://raw.githubusercontent.com/Silverfeelin/LuAnimator/master/readme/invisibleCharacter.png)
+
 ### Setting up the Batch files
 I recommend using these batch files for some of the steps, though if you know how to work with the command line feel free to do it all by hand.
 
@@ -40,7 +42,3 @@ https://drive.google.com/file/d/0B_0CRbs5O9b-cDU4TXFyVTExRFE/view?usp=sharing
 ### Packing your player file
 * Drag the modified `.json` file on top of the `make_versioned_json.bat` file. This will overwrite the existing player file.
  * Make sure you haven't touched the file name.
-
-&nbsp;
-
-![](https://raw.githubusercontent.com/Silverfeelin/LuAnimator/master/readme/invisibleCharacter.png)
