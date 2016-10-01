@@ -26,6 +26,7 @@ If you have already set everything up, skip straight to [[Usage]].
  * `/spawnitem techconsole`
 1. Bind the `LuAnimator Sit` and `LuAnimator Animate` controls in your Controls menu.
  * `Options > Controls`. It is recommended to use the <kbd>G</kbd> and <kbd>H</kbd> keys.
+ * Experienced users: These two actions correspond to `PlayerTechAction2` and `PlayerTechAction3` respectively. If other tech mods also use these binds, they'll use the same binds.
 
 ### You're all set up!
 Next: [[ Usage ]]
