@@ -3,7 +3,7 @@
 ### Quick Reference
 * [[Installation]]
 * [[Usage]]
-* [[Full Guide]]
+* [[Sample Guide]]
 
 ### Other Useful Pages
 * [[Cropping Assets]]
