@@ -46,6 +46,9 @@ You'll want to put the generated code in your `/LuAnimator/scripts/luanimation.l
 
 Remember that image we saved before? Let's turn that into an item. For this we'll use the Drawables Generator.
 
-WORK IN PROGRESS.
+First, drag in one of the frames we started with. This will help you position the canvas later on.  
+Position the frame to your liking, and note down the position values.  
+![](https://raw.githubusercontent.com/Silverfeelin/LuAnimator/master/readme/guide/positionFrame.png)
 
-First, we'll drag in
+Next, select the generated canvas (it appears like a blank image). Use the position values from before.
+Generate the spawn command and paste it in-game.
