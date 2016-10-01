@@ -8,8 +8,12 @@ The frames for a lot of animated game assets are found in single image files. Yo
 ![](https://raw.githubusercontent.com/Silverfeelin/LuAnimator/master/readme/frameDimensions.png)  
 *Selecting a single frame using the `Rectangle Select` tool in Paint.NET.*
 
+&nbsp;
+
 ![](https://raw.githubusercontent.com/Silverfeelin/LuAnimator/master/readme/enterFrameDimensions.png)  
 *Filling in the dimensions for each frame.*
+
+&nbsp;
 
 * Select the image to crop. The file itself will not be modified.
 * Select a location and base file name for the cropped frames.
