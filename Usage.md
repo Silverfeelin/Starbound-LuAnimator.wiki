@@ -33,3 +33,25 @@ This section assumes you have individual frame files. If you have a single image
 
 ![Output](https://raw.githubusercontent.com/Silverfeelin/LuAnimator/master/readme/output.png "Output")  
 *Sample output*
+
+### Setting up the Animation Canvas
+When you generated your code, you were asked to save an image. To enable animations, this image must be converted to drawables and be held by your character.
+
+#### Recommended steps
+1. Run the Drawables Generator.
+1. Select one of your original frames, and position it.
+1. Note down the position values.
+1. Select the generated 'invisible' canvas.
+1. Use the noted down position values from before.
+1. Generate an item (spawn command or export).
+1. Spawn the item using the command in-game, or import the item file.
+
+## Using the Tech
+To be able to see your `animations, you must hold the item created before.
+
+If you have not bound your keys yet, please go back to [[Installation]]. Unable to use the `dash` tech? See [[Using a different Tech]].
+
+* Press the `LuAnimator Animate` key to toggle your animations on or off.
+* Press the `LuAnimator Sit` key to toggle sitting on entities on or off.
+ * When enabled, you will sit on the entity nearest to your cursor.
+ * You can use your movement keys to adjust your position while sitting.
