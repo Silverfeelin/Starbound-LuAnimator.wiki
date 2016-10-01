@@ -55,3 +55,6 @@ If you have not bound your keys yet, please go back to [[Installation]]. Unable 
 * Press the `LuAnimator Sit` key to toggle sitting on entities on or off.
  * When enabled, you will sit on the entity nearest to your cursor.
  * You can use your movement keys to adjust your position while sitting.
+
+## Done
+Now that you're done, you might want to make your character invisible so that just the animations show up. Go to [[Making your character invisible]] for just that.
