@@ -1,5 +1,10 @@
 This guide will help you set up animations, by using sample images and going through all steps.
 
+[1. Installation](#step-1-installation)
+[1. Installation](#step-1-installation)
+[1. Installation](#step-1-installation)
+[1. Installation](#step-1-installation)
+
 ## Step 1: Installation
 
 If you haven't already, install everything needed.
@@ -51,4 +56,5 @@ Position the frame to your liking, and note down the position values.
 ![](https://raw.githubusercontent.com/Silverfeelin/LuAnimator/master/readme/guide/positionFrame.png)
 
 Next, select the generated canvas (it appears like a blank image). Use the position values from before.
-Generate the spawn command and paste it in-game.
+Generate the spawn command and paste it in-game.  
+![](https://raw.githubusercontent.com/Silverfeelin/LuAnimator/master/readme/guide/canvasDrawables.png)
