@@ -3,7 +3,9 @@ This guide will help you set up animations, by using sample images and going thr
 1. [Installation](#step-1-installation)
 2. [Cropping an asset](#step-2-cropping-an-asset)
 3. [Setting up the animation states](#step-3-setting-up-the-animation-states)
-4. [Creating the code](step-4-creating-the-code)
+4. [Creating the code](#step-4-creating-the-code)
+5. [Applying the code](#step-5-applying-the-code)
+6. [Creating the canvas item](#step-6-creating-the-canvas-item)
 
 ## Step 1: Installation
 
