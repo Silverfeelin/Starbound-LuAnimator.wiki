@@ -8,6 +8,7 @@ This guide will help you set up animations, by using sample images and going thr
 4. [Creating the code](#step-4-creating-the-code)
 5. [Applying the code](#step-5-applying-the-code)
 6. [Creating the canvas item](#step-6-creating-the-canvas-item)
+7. [Animate](#step-7-animate)
 
 ## Step 1: Installation
 
